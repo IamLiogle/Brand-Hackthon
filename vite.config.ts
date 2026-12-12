@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Hackathon-Project/',
+    base: './',
     plugins: [
       react(),
       tailwindcss(),
